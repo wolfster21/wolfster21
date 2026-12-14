@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey, I'm Wolfster! 👋
 
-<!--
-**wolfster21/wolfster21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an indie game developer who enjoys making games and experimenting with new ideas.
 
-Here are some ideas to get you started:
+### 🎮 What I Do
+- Game development with Unity
+- Programming with C#
+- Creating and experimenting with game mechanics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies
+- C#
+- Unity
+- Visual Studio
+- Git & GitHub
+
+### 🚀 Projects
+Always working on something new!
+
+### 📫 Find Me
+- GitHub: [@wolfster21](https://github.com/wolfster21)
+- Discord: wolfster
+- Email: wolfster9public@proton.me
+---
+
+*Thanks for stopping by!*
